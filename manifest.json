@@ -1,8 +1,17 @@
 {
   "name": "Minhas Finanças",
   "short_name": "Finanças",
+  "description": "Aplicativo web para controle financeiro pessoal, reserva mensal e organização de tarefas.",
   "start_url": "/meu-financas/",
+  "scope": "/meu-financas/",
   "display": "standalone",
   "background_color": "#090d16",
-  "theme_color": "#090d16"
+  "theme_color": "#090d16",
+  "icons": [
+    {
+      "src": "/meu-financas/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
 }
